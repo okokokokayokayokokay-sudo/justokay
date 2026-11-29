@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <title>hi</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    <style>
+        .btn.disabled {
+            opacity: 0.35;
+            cursor: not-allowed;
+            pointer-events: none;
+            filter: grayscale(100%);
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>hi.</h1>
+        <p><strong>whats up</strong></p>
+        <p class="clock" id="c"></p>
+
+        <div class="buttons">
+            <a class="btn disabled" aria-disabled="true" tabindex="-1">
+                spotify
+            </a>
+
+            <a
+                href="https://soundcloud.com/strange-forces"
+                class="btn"
+                target="_blank"
+                rel="noopener noreferrer"
+            >soundcloud</a>
+        </div>
+    </main>
+
+    <div class="face" id="f">:3</div>
+
+    <img src="sexy.png" class="img" alt="">
+
+    <audio id="s" src="click.fries" preload="auto"></audio>
+</body>
+</html>
