@@ -5,42 +5,52 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="dark light">
+
     <title>hi</title>
+
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
-
-    <style>
-        .btn.disabled {
-            opacity: 0.35;
-            cursor: not-allowed;
-            pointer-events: none;
-            filter: grayscale(100%);
-        }
-    </style>
 </head>
+
 <body>
-    <main>
+    <main class="content">
+
         <h1>hi</h1>
-        <p><strong>ive had this domain for a while now,  ijust never really used it up until now so if it randomly expires or something sorry, the registry keeps acting up. anyway, to anyone who sees this or i sent this to, i attempted *suicide*. sorry if you cared about me but im not happy with this life and everything is hard, ive never felt happy for a while, and im too scared to tell anyone because im afraid of being seen as some attention seeker or a weirdo, but i cant really help to fake how i feel anymore or keep up with work in school and have a stable relationship with anyone because im always aggressive and i dont know why but yea cya</strong></p>
+
+        <p class="message">
+            <strong>
+ive had this domain for a while now,  ijust never really used it up until now so if it randomly expires or something sorry, the registry keeps acting up. anyway, to anyone who sees this or i sent this to, i attempted suicide and hopefully died. sorry if you cared about me or whatever the fuck but im not happy with this life and everything is hard, ive never felt happy for a while, and im too scared to tell anyone because im afraid of being seen as some attention seeker or a weirdo, but i cant really help to fake how i feel anymore or keep up with work in school and have a stable relationship with anyone because im always aggressive and i dont know why but yea cya
+            </strong>
+        </p>
+
         <p class="clock" id="c"></p>
 
-        <div class="buttons">
-            <a class="btn disabled" aria-disabled="true" tabindex="-1">
+        <nav class="buttons" aria-label="Social links">
+
+            <span class="btn disabled" aria-disabled="true">
                 spotify
-            </a>
+            </span>
 
             <a
                 href="https://soundcloud.com/strange-forces"
                 class="btn"
                 target="_blank"
                 rel="noopener noreferrer"
-            >soundcloud</a>
-        </div>
+            >
+                soundcloud
+            </a>
+
+        </nav>
+
     </main>
 
-    <div class="face" id="f">:3</div>
+    <div class="face" id="f" aria-hidden="true">:3</div>
 
-    <img src="sexy.png" class="img" alt="">
+    <img
+        src="sexy.png"
+        class="img"
+        alt=""
+    >
 
     <audio id="s" src="click.fries" preload="auto"></audio>
 </body>
